@@ -37,7 +37,7 @@ https://hicaro081.github.io/trilhatech/
 - Instituição: UNINASSAU Olinda
 - Disciplina: Web coding
 - Professor: Filipe Araújo
-- turma: 2 Periodo
+- turma/periodo: Ciência da Computação 2 periodo
 
 ## Observação
 Este é um projeto educacional. Os links de cursos e documentações levam a plataformas externas.
