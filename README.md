@@ -1,6 +1,6 @@
 # TrilhaTech — Portal de Estudos em Tecnologia
 
-O TrilhaTech é um portal acadêmico estático que reúne trilhas introdutórias e links para materiais gratuitos de tecnologia. O projeto foi desenvolvido com HTML, CSS e JavaScript puro.
+O TrilhaTech é um portal acadêmico que reúne trilhas introdutórias e links para materiais gratuitos de tecnologia. O projeto foi desenvolvido com HTML, CSS e JavaScript.
 
 ## Funcionalidades
 - Página inicial responsiva.
@@ -14,37 +14,30 @@ O TrilhaTech é um portal acadêmico estático que reúne trilhas introdutórias
 - HTML5
 - CSS3
 - JavaScript
-- Google Fonts (Space Grotesk e DM Sans)
-
-Não utiliza backend, banco de dados ou dependências de instalação. Os materiais são acessados por links externos.
+- Google Fonts
 
 ## Como executar localmente
 1. Baixe ou clone este repositório.
 2. Abra a pasta do projeto.
-3. Abra `index.html` no navegador. Também é possível usar a extensão Live Server do Visual Studio Code.
+3. Abra o arquivo `index.html` no navegador.
 
-## Publicação gratuita com GitHub Pages
-1. Crie um repositório público no GitHub, por exemplo `trilhatech`.
-2. Envie os arquivos `index.html`, `style.css`, `script.js` e `README.md` para a raiz do repositório.
-3. No GitHub, abra **Settings → Pages**.
-4. Em **Build and deployment**, selecione **Deploy from a branch**.
-5. Escolha a branch `main` e a pasta `/ (root)`, depois clique em **Save**.
-6. Aguarde a publicação. O endereço será parecido com `https://SEU-USUARIO.github.io/trilhatech/`.
+## Publicação
+O projeto está publicado em:
+
+https://hicaro081.github.io/trilhatech/
 
 ## Integrantes
-Preencha os dados reais da equipe antes de entregar:
 
 | Nome completo | Matrícula |
 |---|---|
-| [Nome do integrante 1] | [Matrícula] |
-| [Nome do integrante 2] | [Matrícula] |
-| [Nome do integrante 3, se houver] | [Matrícula] |
+| Hicaro Miguel do Monte Rodrigues | 01750542 |
+| Luis Felipe Marques de Souza | 01894598 |
 
 ## Informações acadêmicas
-- Instituição: [Nome da instituição]
-- Disciplina: [Nome da disciplina]
-- Professor(a): [Nome do(a) professor(a)]
-- Turma/período: [Turma ou período]
+- Instituição: UNINASSAU Olinda
+- Disciplina: Ciência da Computação
+- Professor: Filipe Araújo
+- turma: 2 Periodo
 
 ## Observação
-Este é um projeto educacional. Os links de cursos e documentações levam a plataformas externas, que podem alterar seus conteúdos e disponibilidade.
+Este é um projeto educacional. Os links de cursos e documentações levam a plataformas externas.
