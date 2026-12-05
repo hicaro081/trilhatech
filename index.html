@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TrilhaTech: portal gratuito de estudos para estudantes de tecnologia.">
+  <title>TrilhaTech | Aprenda tecnologia no seu ritmo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="TrilhaTech início"><span class="brand-mark">T</span> trilha<span>tech</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#trilhas">Trilhas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#materiais">Materiais</a>
+      <a class="nav-cta" href="#trilhas">Começar agora <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> CONHECIMENTO QUE ABRE CAMINHOS</div>
+        <h1>Seu próximo passo<br>começa com <em>conhecimento.</em></h1>
+        <p>Um espaço para descobrir conteúdos, organizar seus estudos e desenvolver habilidades em tecnologia — no seu ritmo e sem complicação.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#trilhas">Explorar trilhas <span>→</span></a>
+          <a class="text-link" href="#sobre">Conheça o projeto <span>↗</span></a>
+        </div>
+        <div class="hero-note"><span class="avatars">✦ ◈ ✧</span> Aprender é uma jornada. Comece por aqui.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração abstrata de tecnologia">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-top"><span></span><span></span><span></span><small>aprendizado.js</small></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="pink">const</span> <span class="cyan">seuFuturo</span> = {</p>
+            <p><b>02</b> &nbsp; habilidade: <span class="green">'tecnologia'</span>,</p>
+            <p><b>03</b> &nbsp; foco: <span class="green">'aprender'</span>,</p>
+            <p><b>04</b> &nbsp; progresso: <span class="yellow">100</span></p>
+            <p><b>05</b> };</p>
+            <p class="code-comment">// um passo de cada vez ✨</p>
+          </div>
+          <div class="code-footer"><span>●</span> projeto em andamento <strong>+</strong></div>
+        </div>
+        <div class="float-tag tag-a">⌘ &nbsp; Pratique</div>
+        <div class="float-tag tag-b">✳ &nbsp; Evolua</div>
+        <div class="hero-spark">✳</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>05</strong><span>áreas para explorar</span></div>
+      <div><strong>100%</strong><span>gratuito para começar</span></div>
+      <div><strong>∞</strong><span>possibilidades de aprender</span></div>
+    </section>
+
+    <section class="section" id="trilhas">
+      <div class="section-heading">
+        <div><div class="eyebrow">ESCOLHA SEU CAMINHO</div><h2>Explore as <em>trilhas.</em></h2></div>
+        <p>Encontre uma área de interesse e dê o primeiro passo para ampliar seus conhecimentos.</p>
+      </div>
+      <div class="filter-row">
+        <div class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar uma trilha..." aria-label="Buscar uma trilha"></div>
+        <div class="filters" role="group" aria-label="Filtrar trilhas">
+          <button class="filter active" data-filter="Todas">Todas</button>
+          <button class="filter" data-filter="Desenvolvimento">Desenvolvimento</button>
+          <button class="filter" data-filter="Dados">Dados</button>
+          <button class="filter" data-filter="Fundamentos">Fundamentos</button>
+        </div>
+      </div>
+      <div class="course-grid" id="courseGrid">
+        <article class="course-card" data-category="Desenvolvimento" data-search="html css desenvolvimento web">
+          <div class="course-icon orange">&lt;/&gt;</div><div class="course-meta"><span>DESENVOLVIMENTO</span><span>01</span></div>
+          <h3>Desenvolvimento Web</h3><p>Aprenda a construir páginas e interfaces para a internet com HTML e CSS.</p>
+          <a href="https://developer.mozilla.org/pt-BR/docs/Learn" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+        <article class="course-card" data-category="Desenvolvimento" data-search="javascript programação lógica">
+          <div class="course-icon yellow">{ }</div><div class="course-meta"><span>DESENVOLVIMENTO</span><span>02</span></div>
+          <h3>JavaScript</h3><p>Conheça a linguagem que adiciona interatividade e dinamismo aos sites.</p>
+          <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+        <article class="course-card" data-category="Desenvolvimento" data-search="python programação iniciante">
+          <div class="course-icon blue">Py</div><div class="course-meta"><span>DESENVOLVIMENTO</span><span>03</span></div>
+          <h3>Python</h3><p>Explore uma linguagem versátil, bastante utilizada em diferentes áreas.</p>
+          <a href="https://docs.python.org/pt-br/3/tutorial/" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+        <article class="course-card" data-category="Dados" data-search="banco de dados sql dados">
+          <div class="course-icon purple">▤</div><div class="course-meta"><span>DADOS</span><span>04</span></div>
+          <h3>Banco de Dados</h3><p>Entenda como informações são organizadas, consultadas e armazenadas.</p>
+          <a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+        <article class="course-card" data-category="Fundamentos" data-search="redes computadores internet fundamentos">
+          <div class="course-icon green">⌁</div><div class="course-meta"><span>FUNDAMENTOS</span><span>05</span></div>
+          <h3>Redes e Internet</h3><p>Descubra como dispositivos se conectam e como a internet funciona.</p>
+          <a href="https://developer.mozilla.org/pt-BR/docs/Learn/Common_questions/Web_mechanics" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+        <article class="course-card featured-card" data-category="Fundamentos" data-search="lógica programação algoritmos fundamentos">
+          <div class="course-icon pink-icon">⌘</div><div class="course-meta"><span>FUNDAMENTOS</span><span>06</span></div>
+          <h3>Lógica de Programação</h3><p>Desenvolva o raciocínio necessário para resolver problemas com algoritmos.</p>
+          <a href="https://www.beecrowd.com.br/" target="_blank" rel="noopener">Acessar materiais <b>↗</b></a>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>Nenhuma trilha encontrada. Tente outro termo.</p>
+    </section>
+
+    <section class="quote-band">
+      <span class="quote-mark">“</span><p>Grandes resultados começam com pequenos passos consistentes.</p><span class="quote-caption">SUA JORNADA, SEU RITMO.</span>
+    </section>
+
+    <section class="section about-section" id="sobre">
+      <div class="about-visual"><div class="about-shape"><span>TT</span><small>APRENDER<br>• PRATICAR<br>• EVOLUIR</small></div><div class="about-sticker">feito para<br>curiosos <b>✳</b></div></div>
+      <div class="about-copy"><div class="eyebrow">NOSSA IDEIA</div><h2>Aprender tecnologia<br>pode ser <em>mais simples.</em></h2>
+        <p>O TrilhaTech é um portal acadêmico criado para reunir caminhos de aprendizagem em tecnologia em um só lugar. A proposta é facilitar a descoberta de materiais introdutórios e fontes de consulta confiáveis.</p>
+        <div class="principles"><div><b>01</b><span><strong>Acesso facilitado</strong><small>Conteúdos organizados por assunto.</small></span></div><div><b>02</b><span><strong>Aprendizado contínuo</strong><small>Estude no seu próprio ritmo.</small></span></div><div><b>03</b><span><strong>Fontes externas</strong><small>Links para documentação e materiais.</small></span></div></div>
+      </div>
+    </section>
+
+    <section class="materials-section" id="materiais">
+      <div class="section-heading">
+        <div><div class="eyebrow">BONS LUGARES PARA COMEÇAR</div><h2>Biblioteca de <em>materiais.</em></h2></div>
+        <p>Algumas plataformas e documentações úteis para continuar aprendendo.</p>
+      </div>
+      <div class="resource-list">
+        <a href="https://www.freecodecamp.org/portuguese/" target="_blank" rel="noopener"><span class="resource-symbol">f</span><span><b>freeCodeCamp</b><small>Exercícios e cursos gratuitos de programação.</small></span><strong>↗</strong></a>
+        <a href="https://www.coursera.org/" target="_blank" rel="noopener"><span class="resource-symbol purple-symbol">C</span><span><b>Coursera</b><small>Cursos de universidades e instituições.</small></span><strong>↗</strong></a>
+        <a href="https://www.khanacademy.org/computing" target="_blank" rel="noopener"><span class="resource-symbol green-symbol">K</span><span><b>Khan Academy</b><small>Conteúdos introdutórios de computação.</small></span><strong>↗</strong></a>
+        <a href="https://github.com/" target="_blank" rel="noopener"><span class="resource-symbol dark-symbol">⌘</span><span><b>GitHub</b><small>Projetos, códigos e colaboração.</small></span><strong>↗</strong></a>
+      </div>
+    </section>
+
+    <section class="closing">
+      <div class="eyebrow">O PRÓXIMO PASSO É SEU</div><h2>Curiosidade é o começo<br>de toda <em>descoberta.</em></h2>
+      <a class="button light-button" href="#trilhas">Encontrar minha trilha <span>→</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#inicio"><span class="brand-mark">T</span> trilha<span>tech</span></a>
+    <p>Projeto acadêmico • Portal de estudos em tecnologia</p>
+    <span>© <span id="year"></span> TrilhaTech. Desenvolvido para fins educacionais.</span>
+  </footer>
+</body>
+</html>
